@@ -1,3 +1,12 @@
+// Function Name : Accept string from userand one character and check that character is present in string or not  
+// Description : used if else.
+// Input :  "Marvellous Multi OS"
+//             e
+// Output :
+//          TRUE
+// Author : Aaditi ManojKumar Varma
+// Date : 16/11/2026
+
 #include<stdio.h>
 
 #define TRUE 1
