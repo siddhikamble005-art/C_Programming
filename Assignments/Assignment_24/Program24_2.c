@@ -1,11 +1,3 @@
-// Function Name : Accept string from userand one character and return freq of that character
-// Description : used if else.
-// Input :  "Marvellous Multi OS"
-//           M
-// Output :
-//          2
-// Author : Aaditi ManojKumar Varma
-// Date : 16/11/2026
 
 #include<stdio.h>
 
