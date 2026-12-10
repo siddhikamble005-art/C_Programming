@@ -1,12 +1,3 @@
-// Function Name : Accept string from user and one character and return index of last occurence of that char
-// Description : used if else.
-// Input :  "Marvellous Multi OS"
-//           M
-// Output :
-//          11
-// Author : Aaditi ManojKumar Varma
-// Date : 16/11/2026
-
 #include<stdio.h>
 
 int LastOcc(char *str, char ch)
