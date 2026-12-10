@@ -1,10 +1,3 @@
-// Function Name : Accept string from user and reverse that string in place
-// Description : used if else.
-// Input :  "abcd"
-// Output :
-//          "dcba"
-// Author : Aaditi ManojKumar Varma
-// Date : 16/11/2026
 
 #include<stdio.h>
 
